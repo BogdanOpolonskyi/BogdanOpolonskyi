@@ -8,7 +8,7 @@ I work on product strategy, growth and experimentation, and I build small tools 
 
 - [personal-website](https://github.com/BogdanOpolonskyi/personal-website): my portfolio, case studies and CV.
 - [movie-picker](https://github.com/BogdanOpolonskyi/movie-picker): picks tonight's movie from your own IMDb watchlist. Next.js and SQLite.
-- [pm-job-hunt-demo](https://github.com/BogdanOpolonskyi/pm-job-hunt-demo): a local job-search tracker for product managers: application pipeline, job board scanning and insights. Demo with fictional data.
+- [roletrail](https://github.com/BogdanOpolonskyi/roletrail): a local job-search tracker with a Kanban board, job board scanning and insights. Demo with fictional data.
 - [store-gap-finder](https://github.com/BogdanOpolonskyi/store-gap-finder): an Apify Actor that ranks e-commerce shops by how well the Apify Store covers them.
 
 ## Contact
